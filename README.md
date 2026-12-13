@@ -1,6 +1,6 @@
 # Black Hole Adventure
 
-Fly around a black hole, ride its gravity, and collect survey beacons — until the event horizon swallows you.
+Fly around a black hole, and ride its gravity — just you, the accretion disk and the event horizon.
 
 **Play:** https://gumirang.github.io/BlackHole/
 

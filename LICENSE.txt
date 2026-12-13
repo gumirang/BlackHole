@@ -1,7 +1,7 @@
 Black Hole Adventure
 Copyright (c) 2026 gumirang. All rights reserved.
 
-The game code, 3D models (ship and beacon), music composition and all other original
+The game code, 3D model (ship), music composition and all other original
 content of this game are the property of the copyright holder.
 You may play the game in your browser. Copying, modifying, redistributing, re-hosting
 or using any part of this game's code or assets in other works is not permitted
